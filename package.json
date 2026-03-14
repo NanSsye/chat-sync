@@ -1,0 +1,33 @@
+{
+  "name": "chat-sync",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenClaw Chat Sync - 同步所有通道消息到Gateway",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch index.ts"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "channel": {
+      "id": "chat-sync",
+      "label": "Chat Sync",
+      "selectionLabel": "Chat Sync (消息同步)",
+      "docsPath": "/channels/chat-sync",
+      "blurb": "同步所有通道消息到Gateway",
+      "order": 99
+    }
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/ws": "^8.5.0",
+    "typescript": "^5.0.0"
+  }
+}

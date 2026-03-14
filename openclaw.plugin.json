@@ -1,0 +1,16 @@
+{
+  "id": "chat-sync",
+  "name": "Chat Sync",
+  "channels": ["chat-sync"],
+  "description": "同步所有通道消息到Gateway chat系统",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "enabled": { "type": "boolean" },
+      "gatewayUrl": { "type": "string" },
+      "gatewayToken": { "type": "string" },
+      "sessionKey": { "type": "string" }
+    }
+  }
+}
